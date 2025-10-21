@@ -127,7 +127,7 @@ Form-Data:
 
 ### 🔹 Postman Collection  
 Kamu juga bisa mengakses dokumentasi dan testing API melalui Postman:  
-👉 **[Klik di sini untuk membuka koleksi Postman kamu](https://app.getpostman.com/join-team?invite_code=b495b5d9ecdeae39fbc357846fcc313e597cab3334a2b7c41eeb080631479eec&target_code=b1288532030be17eb09531afd215e977)**
+👉 **[Klik di sini untuk membuka koleksi Postman](https://app.getpostman.com/join-team?invite_code=b495b5d9ecdeae39fbc357846fcc313e597cab3334a2b7c41eeb080631479eec&target_code=b1288532030be17eb09531afd215e977)**
 
 ---
 
